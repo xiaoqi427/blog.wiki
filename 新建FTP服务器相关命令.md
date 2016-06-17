@@ -1,2 +1,2 @@
-useradd     ftpUserName
-passwd ftpUserName@123
+1. useradd     ftpUserName
+2. passwd ftpUserName@123
